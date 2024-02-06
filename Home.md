@@ -19,7 +19,7 @@ Welcome to the rheadb project wiki! This project provides Python analysis tools 
 To install rheadb, you can use pip:
 
 ```bash
-$ pip install rheadb
+$ pip3 install -i https://test.pypi.org/simple/ rheadb
 ```
 
 ### Usage
