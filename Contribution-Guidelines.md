@@ -42,6 +42,6 @@ If you'd like to contribute code changes to rheadb, please follow these steps:
 
 ## Code of Conduct
 
-Please note that all contributions to rheadb are subject to the project's Code of Conduct. By participating in this project, you agree to abide by its terms and guidelines.
+Please note that all contributions to rheadb are subject to the project's [Code of Conduct](https://github.com/sib-swiss/rheadb/wiki/rheadb-Code-of-Conduct). By participating in this project, you agree to abide by its terms and guidelines.
 
 Thank you for contributing to rheadb!
