@@ -9,34 +9,35 @@
 
 ## Introduction
 
-Welcome to the rheadb project wiki! This project provides Python analysis tools for biochemical reaction database [Rhea](https://www.rhea-db.org/). The tools facilitate data retrieval, processing, and analysis for biochemical researchers and practitioners. For more information, visit the [rheadb repository](https://github.com/sib-swiss/rheadb).
+Welcome to the pyrheadb project wiki! This project provides Python analysis tools for biochemical reaction database [Rhea](https://www.rhea-db.org/). The tools facilitate data retrieval, processing, and analysis for biochemical researchers and practitioners. For more information, visit the [pyrheadb repository](https://github.com/sib-swiss/pyrheadb).
 
 
 ## Getting Started
 
 ### Installation
 
-To install rheadb, you can use pip:
+To install pyrheadb, you can use pip:
 
 ```bash
-$ pip3 install -i https://test.pypi.org/simple/ rheadb
+$ pip3 install -i https://test.pypi.org/simple/ pyrheadb
 ```
 
 ### Usage
 
 Once installed, you can use the provided Python modules to interact with biochemical reactions databases. Here's a basic example that will download the Rhea data and prepare it for the next stages of the analysis.
+Note that you can select a location for rheadata folder such that you can share the downloaded version of Rhea between your projects.
 ```python
-from rheadb.RheaDB import RheaDB
+from pyrheadb.RheaDB import RheaDB
 rdb = RheaDB()
 rdb.set_rhea_data_location('rheadata/')
 rdb.set_rhea_version()
 rdb.loadRhea()
 ```
-Other usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/rheadb/tree/main/examples).
+Other usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
 
 ### Contributing
 
-We welcome contributions to the rheadb project! Whether it's reporting bugs, suggesting new features, or submitting pull requests, your contributions help improve the project for everyone.
+We welcome contributions to the pyrheadb project! Whether it's reporting bugs, suggesting new features, or submitting pull requests, your contributions help improve the project for everyone.
 
 ### Bug Reports
 
@@ -48,16 +49,16 @@ Have an idea for a new feature or enhancement? Feel free to submit a feature req
 
 ### Pull Requests
 
-Interested in contributing code to rheadb? Great! Please follow these steps:
+Interested in contributing code to pyrheadb? Great! Please follow these steps:
 
-1. Fork the rheadb repository.
+1. Fork the pyrheadb repository.
 2. Create a new branch for your feature or bug fix.
 3. Make your changes and ensure all tests pass.
 4. Submit a pull request, describing your changes and their purpose.
 
 ### License
 
-rheadb is licensed under the MIT License. See the [LICENSE](https://github.com/sib-swiss/rheadb/blob/main/LICENSE) file for details.
+pyrheadb is licensed under the MIT License. See the [LICENSE](https://github.com/sib-swiss/rheadb/blob/main/LICENSE) file for details.
 
 
 
