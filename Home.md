@@ -35,6 +35,15 @@ rdb.loadRhea()
 ```
 Other usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
 
+### Applications
+pyrheadb can be used for a variety of applications related to the analysis and integration of the biochemical reactions of Rhea database.
+Examples of the applications are presented in the [Jupyter notebooks](https://github.com/sib-swiss/pyrheadb/tree/main/examples) and can be summarized as follows:
+1. Formatting the Rhea data
+2. Linking the Rhea data based on the common identifiers between tables
+3. Creating a network graph that can be analyzed and navigated using common network analysis tools ([networkx](https://networkx.org/))
+4. Creating reaction SMARTS from rhea reactions based on Atom Mapping ([rxnmapper](https://github.com/rxn4chemistry/rxnmapper))
+5. Applying Rhea reaction SMARTS to compounds and generating reactions
+
 ### Contributing
 
 We welcome contributions to the pyrheadb project! Whether it's reporting bugs, suggesting new features, or submitting pull requests, your contributions help improve the project for everyone.
