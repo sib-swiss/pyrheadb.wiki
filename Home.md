@@ -48,7 +48,8 @@ rdb = RheaDB(rhea_version=131)
 ```
 Alternatively, instantiate the class without defined Rhea version - in this case the latest version of RheaDB will be used.
 ```python
-#rdb = RheaDB()
+from pyrheadb.RheaDB import RheaDB
+rdb = RheaDB()
 ```
 Usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
 
