@@ -22,18 +22,35 @@ To install pyrheadb, you can use pip:
 $ pip3 install -i https://test.pypi.org/simple/ pyrheadb
 ```
 
+Before using pyrheadb, set the location where the downloaded RheaDB folder will be stored (account for approx 400Mb).
+The location has to be set in your .bashrc as an environment variable. 
+Add
+```bash
+export RHEADB_LOC=/your/desired/rheadb/location/
+```
+to your .bashrc. Do not forget to source!
+```
+source .bashrc
+```
+Alternatively, you can export RHEADB_LOC=/your/desired/rheadb/location/ in each terminal window.
+Another alternative is to set the location when the RheaDB class is instantiated:
+```python
+rdb = RheaDB(rhea_versions_folder_location="/your/desired/rheadb/location/")
+```
+
 ### Usage
 
 Once installed, you can use the provided Python modules to interact with biochemical reactions databases. Here's a basic example that will download the Rhea data and prepare it for the next stages of the analysis.
 Note that you can select a location for rheadata folder such that you can share the downloaded version of Rhea between your projects.
 ```python
 from pyrheadb.RheaDB import RheaDB
-rdb = RheaDB()
-rdb.set_rhea_data_location('rheadata/')
-rdb.set_rhea_version()
-rdb.loadRhea()
+rdb = RheaDB(rhea_version=131)
 ```
-Other usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
+Alternatively, instantiate the class without defined Rhea version - in this case the latest version of RheaDB will be used.
+```python
+#rdb = RheaDB()
+```
+Usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
 
 ### Applications
 pyrheadb can be used for a variety of applications related to the analysis and integration of the biochemical reactions of Rhea database.
