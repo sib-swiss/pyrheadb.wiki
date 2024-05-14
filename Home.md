@@ -19,7 +19,7 @@ Welcome to the pyrheadb project wiki! This project provides Python analysis tool
 To install pyrheadb, you can use pip:
 
 ```bash
-$ python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.10
+$ python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.12
 ```
 
 Before using pyrheadb, set the location where the downloaded RheaDB folder will be stored (account for approx 400Mb).
