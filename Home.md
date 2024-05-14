@@ -49,11 +49,8 @@ Note that you can select a location for rheadata folder such that you can share 
 ```python
 rdb = RheaDB(rhea_version=131, rhea_versions_folder_location="/your/desired/rheadb/location/")
 ```
-Alternatively, instantiate the class without defined Rhea version - in this case the latest version of RheaDB will be used.
-```python
-from pyrheadb.RheaDB import RheaDB
-rdb = RheaDB()
-```
+When you instantiate the class without a defined Rhea version the latest version of RheaDB will be used.
+
 Usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
 
 ### Applications
