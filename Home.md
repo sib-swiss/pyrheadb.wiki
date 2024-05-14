@@ -19,7 +19,7 @@ Welcome to the pyrheadb project wiki! This project provides Python analysis tool
 To install pyrheadb, you can use pip:
 
 ```bash
-$ pip3 install -i https://test.pypi.org/simple/ pyrheadb
+$ python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.10
 ```
 
 Before using pyrheadb, set the location where the downloaded RheaDB folder will be stored (account for approx 400Mb).
@@ -40,11 +40,14 @@ rdb = RheaDB(rhea_versions_folder_location="/your/desired/rheadb/location/")
 
 ### Usage
 
-Once installed, you can use the provided Python modules to interact with biochemical reactions databases. Here's a basic example that will download the Rhea data and prepare it for the next stages of the analysis.
-Note that you can select a location for rheadata folder such that you can share the downloaded version of Rhea between your projects.
+Once installed, you can use the provided Python modules to interact with biochemical reaction databases. Here's a basic example that will download the Rhea data and prepare it for the next stages of the analysis.
 ```python
 from pyrheadb.RheaDB import RheaDB
-rdb = RheaDB(rhea_version=131)
+rdb = RheaDB()
+```
+Note that you can select a location for rheadata folder such that you can share the downloaded version of Rhea between your projects.
+```python
+rdb = RheaDB(rhea_version=131, rhea_versions_folder_location="/your/desired/rheadb/location/")
 ```
 Alternatively, instantiate the class without defined Rhea version - in this case the latest version of RheaDB will be used.
 ```python
