@@ -22,7 +22,7 @@ To install pyrheadb, you can use pip:
 $ python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.12
 ```
 
-Before using pyrheadb, set the location where the downloaded RheaDB folder will be stored (account for approx 400Mb).
+Before using pyrheadb, set the location where the downloaded RheaDB folder will be stored (account for approx 1Gb).
 The location has to be set in your .bashrc as an environment variable. 
 Add
 ```bash
