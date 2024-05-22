@@ -77,6 +77,11 @@ To use jupyter lab,add kernel.
 python -m ipykernel install --user --name=pyrheadbenv
 ```
 
+Start jupyter lab
+```bash
+jupyter lab
+```
+
 ### Usage
 
 Once installed, you can use the provided Python modules to interact with biochemical reaction databases. Here's a basic example that will download the Rhea data and prepare it for the next stages of the analysis.
