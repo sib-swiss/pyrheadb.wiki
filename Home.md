@@ -16,26 +16,62 @@ Welcome to the pyrheadb project wiki! This project provides Python analysis tool
 
 ### Installation
 
-To install pyrheadb, you can use pip:
+To install python, go to [python.org](https://www.python.org/downloads/).
 
+To install pip, follow instructions at [pip page](https://pip.pypa.io/en/stable/installation/).
+
+For the following installation, please, use pip and virtual environment created with **virtualenv**. In our tests, conda installations were unstable.
 ```bash
-python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.12
+pip install virtualenv
+```
+
+Go to the folder where your environment for pyrheadb will be stored.
+```bash
+cd /your/path/to/env/folder
+```
+
+Create virtual environment.
+```bash
+virtualenv pyrheadbenv
+```
+
+Activate virtual environment.
+```bash
+source ./pyrheadbenv/bin/activate
 ```
 
 Before using pyrheadb, set the location where the downloaded RheaDB folder will be stored (account for approx 1Gb).
 The location has to be set in your .bashrc as an environment variable. 
+Open your bashrc
+```bash
+vim ~/.bashrc
+```
+
 Add
 ```bash
 export RHEADB_LOC=/your/desired/rheadb/location/
 ```
-to your .bashrc. Do not forget to source!
+to your ~/.bashrc. 
+
+Do not forget to source!
 ```
-source .bashrc
+source ~/.bashrc
 ```
-Alternatively, you can export RHEADB_LOC=/your/desired/rheadb/location/ in each terminal window.
+Alternatively, you can export RHEADB_LOC=/your/desired/rheadb/location/ in each new terminal window.
+
 Another alternative is to set the location when the RheaDB class is instantiated:
 ```python
 rdb = RheaDB(rhea_versions_folder_location="/your/desired/rheadb/location/")
+```
+
+To install pyrheadb, use pip:
+```bash
+python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.12
+```
+
+To use jupyter lab,add kernel.
+```bash
+python -m ipykernel install --user --name=pyrheadbenv
 ```
 
 ### Usage
@@ -52,6 +88,7 @@ rdb = RheaDB(rhea_version=131, rhea_versions_folder_location="/your/desired/rhea
 When you instantiate the class without a defined Rhea version the latest version of RheaDB will be used.
 
 Usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
+You can download the Jupyter notebooks from the git page and run them using the _pyrheadbenv_ environment.
 
 ### Applications
 pyrheadb can be used for a variety of applications related to the analysis and integration of the biochemical reactions of Rhea database.
