@@ -39,8 +39,9 @@ source ~/.bashrc
 ```
 Alternatively, you can export RHEADB_LOC=/your/desired/rheadb/location/ in each new terminal window.
 
-Another alternative is to set the location when the RheaDB class is instantiated:
+Another alternative **after the installation is competed** is to set the location when the RheaDB class is instantiated:
 ```python
+# Do not run it at this point in installation!
 rdb = RheaDB(rhea_versions_folder_location="/your/desired/rheadb/location/")
 ```
 
