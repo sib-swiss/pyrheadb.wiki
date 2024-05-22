@@ -69,7 +69,7 @@ source ./pyrheadbenv/bin/activate
 
 To install pyrheadb, use pip:
 ```bash
-python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.12
+python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.13
 ```
 
 To use jupyter lab,add kernel.
