@@ -20,26 +20,6 @@ To install python, go to [python.org](https://www.python.org/downloads/).
 
 To install pip, follow instructions at [pip page](https://pip.pypa.io/en/stable/installation/).
 
-For the following installation, please, use pip and virtual environment created with **virtualenv**. In our tests, conda installations were unstable.
-```bash
-pip install virtualenv
-```
-
-Go to the folder where your environment for pyrheadb will be stored.
-```bash
-cd /your/path/to/env/folder
-```
-
-Create virtual environment.
-```bash
-virtualenv pyrheadbenv
-```
-
-Activate virtual environment.
-```bash
-source ./pyrheadbenv/bin/activate
-```
-
 Before using pyrheadb, set the location where the downloaded RheaDB folder will be stored (account for approx 1Gb).
 The location has to be set in your .bashrc as an environment variable. 
 Open your bashrc
@@ -63,6 +43,28 @@ Another alternative is to set the location when the RheaDB class is instantiated
 ```python
 rdb = RheaDB(rhea_versions_folder_location="/your/desired/rheadb/location/")
 ```
+
+For the following installation, please, use pip and virtual environment created with **virtualenv**. In our tests, conda installations were unstable.
+```bash
+pip install virtualenv
+```
+
+Go to the folder where your environment for pyrheadb will be stored.
+```bash
+cd /your/path/to/env/folder
+```
+
+Create virtual environment.
+```bash
+virtualenv pyrheadbenv
+```
+
+Activate virtual environment.
+```bash
+source ./pyrheadbenv/bin/activate
+```
+
+
 
 To install pyrheadb, use pip:
 ```bash
