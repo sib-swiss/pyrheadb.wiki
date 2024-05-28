@@ -91,7 +91,7 @@ rdb = RheaDB()
 ```
 Note that you can select a location for rheadata folder such that you can share the downloaded version of Rhea between your projects.
 ```python
-rdb = RheaDB(rhea_version=131, rhea_versions_folder_location="/your/desired/rheadb/location/")
+rdb = RheaDB(rhea_version=132, rhea_versions_folder_location="/your/desired/rheadb/location/")
 ```
 When you instantiate the class without a defined Rhea version the latest version of RheaDB will be used.
 
