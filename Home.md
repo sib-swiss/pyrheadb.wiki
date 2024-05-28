@@ -98,7 +98,7 @@ When you instantiate the class without a defined Rhea version the latest version
 Usage cases are demonstrated in [Jupyter notebooks of the project](https://github.com/sib-swiss/pyrheadb/tree/main/examples).
 You can download the Jupyter notebooks from the git page and run them using the _pyrheadbenv_ environment.
 
-### Applications
+## Applications
 pyrheadb can be used for a variety of applications related to the analysis and integration of the biochemical reactions of Rhea database.
 Examples of the applications are presented in the [Jupyter notebooks](https://github.com/sib-swiss/pyrheadb/tree/main/examples) and can be summarized as follows:
 1. Formatting the Rhea data
@@ -107,19 +107,19 @@ Examples of the applications are presented in the [Jupyter notebooks](https://gi
 4. Creating reaction SMARTS from rhea reactions based on Atom Mapping ([rxnmapper](https://github.com/rxn4chemistry/rxnmapper))
 5. Applying Rhea reaction SMARTS to compounds and generating reactions
 
-### Contributing
+## Contributing
 
 We welcome contributions to the pyrheadb project! Whether it's reporting bugs, suggesting new features, or submitting pull requests, your contributions help improve the project for everyone.
 
-### Bug Reports
+## Bug Reports
 
 If you encounter any bugs or issues, please open a new issue on the GitHub repository, providing as much detail as possible about the problem and how to reproduce it.
 
-### Feature Requests
+## Feature Requests
 
 Have an idea for a new feature or enhancement? Feel free to submit a feature request on the GitHub repository, explaining your suggestion and its potential benefits. Start the issue title with [Feature Request].
 
-### Pull Requests
+## Pull Requests
 
 Interested in contributing code to pyrheadb? Great! Please follow these steps:
 
@@ -128,7 +128,7 @@ Interested in contributing code to pyrheadb? Great! Please follow these steps:
 3. Make your changes and ensure all tests pass.
 4. Submit a pull request, describing your changes and their purpose.
 
-### License
+## License
 
 pyrheadb is licensed under the MIT License. See the [LICENSE](https://github.com/sib-swiss/rheadb/blob/main/LICENSE) file for details.
 
