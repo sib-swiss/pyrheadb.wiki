@@ -65,7 +65,10 @@ Activate virtual environment.
 source ./pyrheadbenv/bin/activate
 ```
 
-
+Clone pyrheadb from git to access Jupyter notebooks.
+```bash
+git clone https://github.com/sib-swiss/pyrheadb.git
+```
 
 To install pyrheadb, use pip:
 ```bash
