@@ -9,7 +9,7 @@
 
 ## Introduction
 
-Welcome to the pyrheadb project wiki! This project provides Python analysis tools for biochemical reaction database [Rhea](https://www.rhea-db.org/). The tools facilitate data retrieval, processing, and analysis for biochemical researchers and practitioners. For more information, visit the [pyrheadb repository](https://github.com/sib-swiss/pyrheadb).
+Welcome to the pyrheadb project wiki! This project provides Python analysis tools for the biochemical reaction database [Rhea](https://www.rhea-db.org/). The tools facilitate data retrieval, processing, and analysis for biochemical researchers and practitioners. For more information, visit the [pyrheadb repository](https://github.com/sib-swiss/pyrheadb).
 
 
 ## Getting Started
@@ -37,9 +37,9 @@ Do not forget to source!
 ```
 source ~/.bashrc
 ```
-Alternatively, you can export RHEADB_LOC=/your/desired/rheadb/location/ in each new terminal window.
+Alternatively, export RHEADB_LOC=/your/desired/rheadb/location/ in each new terminal window.
 
-Another alternative **after the installation is competed** is to set the location when the RheaDB class is instantiated:
+Another alternative **after the installation is completed** is to set the location when the RheaDB class is instantiated:
 ```python
 # Do not run it at this point in installation!
 rdb = RheaDB(rhea_versions_folder_location="/your/desired/rheadb/location/")
@@ -72,7 +72,7 @@ git clone https://github.com/sib-swiss/pyrheadb.git
 
 To install pyrheadb, use pip:
 ```bash
-python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pyrheadb==0.0.17
+pip install pyrheadb
 ```
 
 To use jupyter lab,add kernel.
