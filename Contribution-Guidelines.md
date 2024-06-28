@@ -40,6 +40,21 @@ If you'd like to contribute code changes to rheadb, please follow these steps:
 
 7. Merge: Once your pull request has been approved and all feedback addressed, it will be merged into the main branch.
 
+## Development
+
+Install dependencies:
+
+
+```bash
+pip install -e ".[test]"
+```
+
+Run tests with coverage:
+
+```bash
+pytest --cov
+```
+
 ## Code of Conduct
 
 Please note that all contributions to rheadb are subject to the project's [Code of Conduct](https://github.com/sib-swiss/rheadb/wiki/rheadb-Code-of-Conduct). By participating in this project, you agree to abide by its terms and guidelines.
