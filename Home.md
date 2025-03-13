@@ -29,6 +29,7 @@ vim ~/.bashrc
 
 Add
 ```bash
+alias pyrheadb='/path/to/your/pyrheadb.py'
 export RHEADB_LOC=/your/desired/rheadb/location/
 ```
 to your ~/.bashrc. 
