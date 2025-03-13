@@ -144,7 +144,21 @@ substrates = input_string.split(',')
 df_predicted = predictor.predict_reactions(substrates)
 df_predicted.to_csv(f'predicted_reactions_{input_string}.tsv', sep='\t', index=False)
 ```
+## CLI
 
+For creating reaction SMARTS
+```python
+pyrheadb --smarts
+```
+For predicting reactions from substrates
+```terminal
+pyrheadb --predict --substrates CCC=O
+```
+
+For detecting disconnected compounds
+```terminal
+pyrheadb --dxd_compounds --network_type inchikey
+```
 ## Contributing
 
 We welcome contributions to the pyrheadb project! Whether it's reporting bugs, suggesting new features, or submitting pull requests, your contributions help improve the project for everyone.
