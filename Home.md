@@ -150,7 +150,7 @@ For creating reaction SMARTS
 ```python
 pyrheadb --smarts
 ```
-For predicting reactions from substrates
+For predicting reactions from substrates based on SMARTS
 ```terminal
 pyrheadb --predict --substrates CCC=O
 ```
