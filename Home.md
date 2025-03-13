@@ -108,8 +108,38 @@ Examples of the applications are presented in the [Jupyter notebooks](https://gi
 1. Formatting the Rhea data
 2. Linking the Rhea data based on the common identifiers between tables
 3. Creating a network graph that can be analyzed and navigated using common network analysis tools ([networkx](https://networkx.org/))
+```python
+"""
+This example shows how to get all inchikeys of the compounds, disconnected from the main metabolism cluster of Rhea reaction network
+"""
+from pyrheadb.RheaDB import RheaDB
+from pyrheadb.ReactionNetwork import ReactionNetwork
+rdb = RheaDB()
+rxnnet = ReactionNetwork(rdb, type='inchikey')
+comps = rxnnet.get_disconnected_compounds()
+```
 4. Creating reaction SMARTS from rhea reactions based on Atom Mapping ([rxnmapper](https://github.com/rxn4chemistry/rxnmapper))
+```python
+"""
+This example shows how to generate SMARTS.json and SMARTS.tsv in rhea RHEADB_LOC
+"""
+from pyrheadb.RheaDB import RheaDB
+from pyrheadb.ReactionSmartsConverter import ReactionSmartsConverter
+rdb = RheaDB()
+converter = ReactionSmartsConverter(rdb)
+converter.convert_all_rhea_smiles_to_smarts()
+```
 5. Applying Rhea reaction SMARTS to compounds and generating reactions
+```python
+"""
+This example shows how to predict reaction for an input substrate based on the Rhea SMARTS templates
+"""
+from pyrheadb.RheaDB import RheaDB
+from pyrheadb.ReactionSmartsConverter import ReactionSmartsConverter
+rdb = RheaDB()
+converter = ReactionSmartsConverter(rdb)
+converter.convert_all_rhea_smiles_to_smarts()
+```
 
 ## Contributing
 
