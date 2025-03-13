@@ -135,10 +135,14 @@ converter.convert_all_rhea_smiles_to_smarts()
 This example shows how to predict reaction for an input substrate based on the Rhea SMARTS templates
 """
 from pyrheadb.RheaDB import RheaDB
-from pyrheadb.ReactionSmartsConverter import ReactionSmartsConverter
+from pyrheadb.ReactionPrediction import ReactionPrediction
 rdb = RheaDB()
-converter = ReactionSmartsConverter(rdb)
-converter.convert_all_rhea_smiles_to_smarts()
+predictor = ReactionPrediction(rhea_db)
+
+input_string = "CCC=O,C(C)CC(=O)[O-]"
+substrates = input_string.split(',')
+df_predicted = predictor.predict_reactions(substrates)
+df_predicted.to_csv(f'predicted_reactions_{input_string}.tsv', sep='\t', index=False)
 ```
 
 ## Contributing
